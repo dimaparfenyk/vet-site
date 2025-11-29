@@ -1,7 +1,11 @@
+import { PageTitle } from "../../components/PageTitle";
+import { TotalSection } from "../../components/TotalSection";
+
 export const Contacts = () => {
+  const title = "Contacts";
   return (
-    <div>
-      <h1>Contacts</h1>
-    </div>
+    <TotalSection>
+      <PageTitle title={title} />
+    </TotalSection>
   );
 };

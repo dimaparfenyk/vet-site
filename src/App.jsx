@@ -10,7 +10,7 @@ export const App = () => {
       <Routes>
         <Route index path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
-        <Route path="/doctors" element={<Doctors />} />
+        <Route path="/team" element={<Doctors />} />
         <Route path="/services" element={<Services />} />
         <Route path="/contacts" element={<Contacts />} />
         <Route path="*" element={<NotFound />} />

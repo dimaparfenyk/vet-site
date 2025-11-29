@@ -29,6 +29,7 @@ ol {
 
 a {
   text-decoration: none;
+  cursor: pointer;
   color: inherit;
 }
 
@@ -42,6 +43,10 @@ select {
   outline: none;
   color: inherit;
 }
+
+button {
+  cursor:pointer;
+  }
 
 table {
   border-collapse: collapse;
@@ -77,7 +82,9 @@ input[type="number"]::-webkit-outer-spin-button {
   margin: 0;
 }
 
-a.active {
+${
+  "" /* a.active {
   color: red;
+} */
 }
 `;
